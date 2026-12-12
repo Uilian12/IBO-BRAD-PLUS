@@ -1,0 +1,157 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080b16;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo {
+  font-size: 42px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: #ffffff;
+}
+
+.logo span {
+  color: #d6a83e;
+}
+
+.header p {
+  color: #a9afc2;
+  margin-top: 10px;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 440px;
+  background: #12182a;
+  border: 1px solid #29334d;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 15px 45px #00000066;
+}
+
+.login-box h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.login-box > p {
+  color: #a9afc2;
+  margin-bottom: 24px;
+}
+
+.access-options {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.option {
+  flex: 1;
+  padding: 14px 8px;
+  border: 1px solid #3b4560;
+  border-radius: 9px;
+  background: #1b2339;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.option.active {
+  background: #d6a83e;
+  border-color: #d6a83e;
+  color: #111111;
+}
+
+form h2 {
+  font-size: 19px;
+  margin-bottom: 20px;
+  color: #d6a83e;
+}
+
+label {
+  display: block;
+  margin: 14px 0 8px;
+  font-size: 14px;
+  color: #dce1ee;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #3b4560;
+  background: #080e1d;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #d6a83e;
+}
+
+.login-button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 24px;
+  border: none;
+  border-radius: 9px;
+  background: #d6a83e;
+  color: #111111;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-button:focus,
+.option:focus {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+
+#message {
+  margin-top: 15px;
+  color: #d6a83e;
+  font-size: 14px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+footer {
+  margin-top: 30px;
+  color: #747e98;
+  font-size: 12px;
+}
+
+@media (min-width: 900px) {
+  .login-box {
+    max-width: 480px;
+    padding: 40px;
+  }
+}
